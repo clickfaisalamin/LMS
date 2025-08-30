@@ -1,0 +1,30 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="LMS.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LMS</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="img/favicon.ico" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <!--#include file="component/all_in_css.html"-->
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <%-----header-----%>
+            <!--#include file="component/navbar.html"-->
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+            <%-----footer-----%>
+            <!--#include file="component/footer.html"-->
+        </div>
+    </form>
+    <%-------js----%>
+    <!--#include file="component/all_in_js.html"-->
+</body>
+</html>

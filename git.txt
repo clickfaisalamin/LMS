@@ -1,0 +1,46 @@
+$ git config --global user.name faisal
+ 
+ $ git config --global user.email "faisalblaze@gmail.com"
+ 
+ $ touch .gitignore
+
+ $  git init
+
+ 
+ $  git add .
+ 
+ $  git commit -m "LMS"
+ 
+ $  git status
+ 
+ $  git remote add origin https://github.com/faisalblaze/Library-Management-System.git
+ 
+ $  git push origin master	
+ or, 
+ $  git push -f origin master	
+ 
+#--to create new branch
+ 
+ git checkout -b dew
+ 
+#--to active new branch 
+ 
+ git push -u origin dew
+ 
+ git checkout dew
+ 
+#--- to remove project from branch
+
+$ git rm --cached -r .
+$ git commit -m "title"
+$ git push -f origin <base name>
+
+#--- remove local dir
+
+$ git clean -f -d
+
+
+#----------user permission----
+
+git config user.name "new name"
+git config credential.username "new name"
